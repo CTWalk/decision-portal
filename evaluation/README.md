@@ -10,7 +10,7 @@ Three conditions, same model/version, runtime, reasoning setting, task context, 
 
 - A: native agent, no added decision instruction.
 - B: native agent plus the exact generic instruction below.
-- C: native agent plus Decision Portal, installed from a pinned release-candidate commit. Explicitly invoke the portal for this comparison. Expose only SKILL.md and its seven references, not the evaluation directory. Let it select and load references normally; do not concatenate all seven.
+- C: native agent plus Decision Portal, installed from a pinned release-candidate commit. Explicitly invoke the portal for this comparison. Expose only SKILL.md and the `references/` directory (seven method references plus `cases.md`), not the evaluation directory. Let it select and load references normally; do not concatenate all seven.
 
 Condition B (verbatim):
 
