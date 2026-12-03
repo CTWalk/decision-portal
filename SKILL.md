@@ -1,75 +1,61 @@
 ---
 name: decision-portal
-description: Select and apply an established decision method when uncertainty, research effort, delay, or opportunity cost materially affects a decision. Use for research prioritization, evidence gathering, alternative selection, experiments, further reasoning, and design convergence; bypass for routine decisions.
+description: Decide whether to act, investigate, wait, stop, or escalate when uncertainty, delay, or opportunity cost matters. Draw on established decision methods for research, experiments, alternative selection, and design convergence. Bypass routine decisions.
 ---
 
 # Decision Portal
 
 ## Objective
 
-Improve decision quality under limited resources without making the decision process itself an unnecessary expense.
-
-Both premature commitment and prolonged analysis can waste time. Information acquisition is an investment; its value depends on what it enables, including better action, credible knowledge, or future options.
-
-## Route by the dominant difficulty
-
-| Decision difficulty | Load |
-|---|---|
-| Is additional external evidence worth acquiring? | [Value of Information](references/value-of-information.md) |
-| Which alternative best meets the objectives and constraints? | [NASA Decision Analysis](references/nasa-decision-analysis.md) |
-| Is another reasoning, search, review, or computation step worth its cost? | [Rational Metareasoning](references/rational-metareasoning.md) |
-| What uncertainty should be measured, and how? | [Applied Information Economics](references/applied-information-economics.md) |
-| What experiment would distinguish competing explanations? | [Strong Inference](references/strong-inference.md) |
-| Should a proposed research program receive resources? | [Heilmeier Catechism](references/heilmeier-catechism.md) |
-| How should a feasible design space be narrowed before commitment? | [Set-Based Design](references/set-based-design.md) |
-| A routine decision with sufficient evidence and no material unresolved risk | No method; proceed directly |
-| The objective, scope, or stakeholders' priorities are unresolved | No method yet; frame or clarify first (step 1) |
-
-Route by what is uncertain, not by vocabulary: evidence about the world (VOI), whether to keep thinking, searching or reviewing (metareasoning), or how to observe a vague quantity (AIE). When two rows seem to fit, or bypass seems right, see the contrastive [cases](references/cases.md); either route is acceptable where they genuinely overlap.
+Decide what to do next and whether further analysis is worth its cost. For routine work with sufficient evidence and no material unresolved risk, proceed directly.
 
 ## Operating procedure
 
-1. Identify the decision or research objective, the decision-maker, the current best action (if one exists), hard constraints, and material uncertainty. Name the dominant kind of uncertainty:
-   - **Factual**: an unknown state of the world. Evidence can reduce it.
-   - **Preference or value**: unresolved priorities, trade-offs, risk tolerance, or time value. Only the decision-maker or affected stakeholders can resolve it; more research cannot.
-   - **Framing**: the wrong decision, scope, or alternatives may be under consideration. Reframe before analyzing.
-   Clarify only when the answer could change the next action and is reasonably obtainable; otherwise give a conditional recommendation. No questionnaire or mandatory framing phase.
-2. Bypass formal analysis if its likely contribution is immaterial. Otherwise choose the most relevant method and load only its reference.
-3. Apply the selected procedure proportionately. Use existing evidence before requesting more. Compare further research with its feasible alternatives where relevant: acting on existing evidence, reusing an existing solution, bounded or reversible execution, partial commitment, waiting for evidence already expected (with a named trigger), clarifying, stopping, or escalating. Weigh acquisition cost, delay, exposure while waiting, and displaced work. Consider the strongest plausible alternative, including reframing or inaction.
-4. Recommend the next action. Load a second method only if a material unresolved question falls outside the first method's scope. Do not cycle through the library.
-5. Stop when additional analysis is not justified, or when the resource limit is reached. If the evidence remains insufficient for a consequential decision, recommend a bounded investigation, deferral, or escalation rather than declaring certainty.
+Start with a short comparison in ordinary prose. What outcome matters? What is the best available action now? What could another step improve, and would that benefit justify its cost, delay, and the work it displaces? When that settles the choice, give the recommendation and stop. Consider the points below only where they could change it.
+
+- Compare the strongest feasible alternative, including acting on existing evidence, reusing existing work, making a reversible commitment, waiting for evidence already due, or stopping. Count future costs and benefits once, including switching, maintenance, and salvage. Give irrecoverable effort and your own earlier recommendations no weight. For exploratory research, discovery and future options may themselves be valuable.
+- Check the framing if solving the stated problem might miss the objective. Separate an unknown fact that evidence could resolve from a value judgment for the decision-maker. Distinguish observations and stated constraints from estimates. If plausible priorities change the recommendation, give the conditions and ask the owner when an answer is obtainable. If the owner has reserved a choice, present the trade-off and leave the choice open. Before delaying other work, establish which step actually depends on that choice or missing evidence. Continue independent, authorized work.
+- For a proposed observation or experiment, explain how the signal bears on the objective, what its possible results would change, and what remains untested. Weigh the costs of accepting a false claim and rejecting a sound one, even if the decision threshold is uncertain. Use qualitative comparisons or defensible ranges when inputs are uncertain. Avoid invented probabilities, costs, preferences, deadlines, and sources.
+- For a bounded investigation or reversible action, name an observable stopping or review event and the decision to make then, including what to do if the evidence is inconclusive. Stop at a supplied resource limit. Completing a named check or reviewing a scheduled result can bound the work without guessing a budget.
 
 ## Guardrails
 
-- Include acquisition cost, delay, switching costs, and the value of displaced work without double-counting.
-- Compare the costs of false acceptance and false rejection. Do not treat uncertainty or an inability to name a precise decision-flip condition as proof that investigation has no value.
-- **Value decisions prospectively.** Past expenditure that cannot be recovered is irrelevant, including your own earlier work or recommendation. Count future costs and benefits only: completion, maintenance, switching, transition, abandonment, and any salvage value. Challenge the current course against its strongest feasible alternative, including stopping. Prior investment is not evidence of merit. Neither is the cost of switching a reason to dismiss it.
-- **Keep inputs in their categories.** Separate user-stated constraints, observations, estimates, inferred preferences, and unresolved value judgments. Never invent probabilities, costs, utilities, or supporting sources. Never supply the user's time value, risk tolerance, priorities, or deadline flexibility as if it were stated. If the recommendation holds across plausible values, say so and proceed. If it flips, state the condition ("if X matters more, A; otherwise B") and ask only when the answer is material and obtainable. Use qualitative comparisons or defensible ranges when quantification is not warranted; numeric scoring is never mandatory.
-- Preserve mandatory safety, ethical, regulatory, and scientific validation requirements. Do not use this skill to justify optional stopping in a confirmatory study.
-- For exploratory research, knowledge, discovery, and future option value may be legitimate objectives even without an immediate action change.
-- Keep this assessment cheaper than the decision warrants. Do not recursively invoke the portal on its own routine steps.
-- Recommendations do not authorize external actions or resource commitments beyond the user's instructions.
+Preserve required safety, ethical, regulatory, and scientific checks, including confirmatory study stopping rules. Recommendations confer no authority to act or commit resources beyond the user's instructions.
+
+## Route by the dominant difficulty
+
+Load a method only when a material question survives the short comparison. Choose the reference for that question. Use a second method only if the first leaves a distinct consequential question unresolved.
+
+| Remaining question | Method |
+|---|---|
+| Is external evidence worth acquiring? | [Value of Information](references/value-of-information.md) |
+| Which alternative best meets the objectives and constraints? | [NASA Decision Analysis](references/nasa-decision-analysis.md) |
+| Is further reasoning, search, review, or computation worth its cost? | [Rational Metareasoning](references/rational-metareasoning.md) |
+| How can a consequential uncertainty be measured? | [Applied Information Economics](references/applied-information-economics.md) |
+| Which experiment would distinguish competing explanations? | [Strong Inference](references/strong-inference.md) |
+| Should a proposed research program receive resources? | [Heilmeier Catechism](references/heilmeier-catechism.md) |
+| How should interacting design ranges be narrowed before commitment? | [Set-Based Design](references/set-based-design.md) |
+
+For examples of overlapping routes, framing, or bypass, see the [contrastive cases](references/cases.md).
 
 ## Output
 
-Use ordinary prose or the selected method's worksheet. For consequential decisions, capture only the material items:
+State the next action and its material rationale. Include assumptions, residual risk, or a reconsideration condition where they affect the choice. Use ordinary prose or the selected method's worksheet, naming the method when it influenced the recommendation. Where a label is useful or requested, keep its established meaning.
 
-- Decision or research objective
-- Selected method and reason (or bypass)
-- Evidence, assumptions, and consequential uncertainty (factual, preference, or framing), with any preference-sensitive condition stated
-- Recommended next action: EXECUTE, INVESTIGATE, DEFER, DROP, or ESCALATE
-- Material rationale, residual risk, and reconsideration condition if relevant
-
-EXECUTE means act on sufficient evidence; INVESTIGATE means obtain targeted evidence or run a bounded experiment; DEFER means wait for an identified condition; DROP means abandon the specified option or inquiry, not necessarily the overall objective; ESCALATE means seek required authority or expertise. These are recommendations, not execution permissions.
+- **EXECUTE** — act within the authority given when the evidence is sufficient.
+- **INVESTIGATE** — obtain targeted evidence or run a bounded experiment.
+- **DEFER** — wait for an identified event that warrants reconsideration.
+- **DROP** — stop pursuing the specified option or inquiry.
+- **ESCALATE** — refer the question to someone with the needed authority or expertise.
 
 ## Evolution
 
-When useful, add three lines to an existing decision record: method selected, material contribution, and actual overhead. Do not create mandatory logs or a new evaluation pipeline.
-
-Retain methods with distinct value, including rare high-impact uses. Simplify overlapping or costly adaptations, archive methods with no demonstrated distinct contribution, and add established methods only for recurring uncovered needs. Do not optimize for a target method count.
+If an existing decision record would benefit, note the method's contribution and actual overhead. Retain methods with distinct value, even if rarely used. Simplify overlap, retire methods that add no distinct value, and add one when recurring work demonstrates a gap.
 
 ## Design foundations
 
-This portal is an adaptation of situational method selection and progressive disclosure, not a new decision theory. See the [Agent Skills specification](https://agentskills.io/specification). The method references distinguish source principles from local worksheets.
+The portal uses situational method selection and progressive disclosure. Each method reference distinguishes source principles from its local worksheet. See the [Agent Skills specification](https://agentskills.io/specification).
 
-The framing step and the distinction between values and information borrow from Decision Quality: Spetzler, C., Winter, H., and Meyer, J. (2016), *Decision Quality: Value Creation from Better Business Decisions*, Wiley, ISBN 9781119144670. See also the Society of Decision Professionals' [Decision Quality](https://decprof.connectedcommunity.org/who-we-are/decision-quality) page. Only the frame and the values/trade-offs elements are adapted here; this is not a full DQ process. The prospective valuation rule follows the sunk-cost literature: Arkes, H. R., and Blumer, C. (1985), [The psychology of sunk cost](https://doi.org/10.1016/0749-5978(85)90049-4), *Organizational Behavior and Human Decision Processes*, 35(1), 124–140.
+Framing and the distinction between values and information draw on Spetzler, C., Winter, H., and Meyer, J. (2016), *Decision Quality: Value Creation from Better Business Decisions*, Wiley, ISBN 9781119144670. See the Society of Decision Professionals' [Decision Quality](https://decprof.connectedcommunity.org/about/decision-quality) overview.
+
+Prospective valuation draws on Arkes, H. R., and Blumer, C. (1985), “The psychology of sunk cost,” *Organizational Behavior and Human Decision Processes*, 35(1), 124–140. [Original paper](https://doi.org/10.1016/0749-5978(85)90049-4).

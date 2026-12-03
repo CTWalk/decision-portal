@@ -2,8 +2,8 @@
 
 ## Sources
 
-- Sobek, D. K. II, Ward, A. C., and Liker, J. K. (1999), [Toyota's Principles of Set-Based Concurrent Engineering](https://shop.sloanreview.mit.edu/store/toyotas-principles-of-set-based-concurrent-engineering), *Sloan Management Review*, 40(2), 67–83.
-- [Set-based design: a review and new directions](https://www.cambridge.org/core/journals/design-science/article/setbased-design-a-review-and-new-directions/DD708BAB57193C6635CA85C7508FE82E), *Design Science* (2020).
+- Sobek, D. K. II, Ward, A. C., and Liker, J. K. (1999), [Toyota's Principles of Set-Based Concurrent Engineering](https://www.montana.edu/dsobek/research.html), *Sloan Management Review*, 40(2), 67–83.
+- Toche, B., Pellerin, R., and Fortin, C. (2020), [Set-based design: a review and new directions](https://www.cambridge.org/core/journals/design-science/article/setbased-design-a-review-and-new-directions/DD708BAB57193C6635CA85C7508FE82E), *Design Science*, 6. [DOI](https://doi.org/10.1017/dsj.2020.16)
 
 This worksheet adapts set-based engineering principles for small design decisions.
 

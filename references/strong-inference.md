@@ -2,7 +2,7 @@
 
 ## Source
 
-Platt, J. R. (1964), [Strong Inference](https://doi.org/10.1126/science.146.3642.347), *Science*, 146(3642), 347–353.
+Platt, J. R. (1964), [Strong Inference](https://doi.org/10.1126/science.146.3642.347), *Science*, 146(3642), 347–353. [University-hosted copy](https://www.stat.cmu.edu/~brian/jdelaney/platt-strong-inference-science-1964.pdf)
 
 The following procedure and worksheet adapt the scientific method described by Platt.
 

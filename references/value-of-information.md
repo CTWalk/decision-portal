@@ -2,9 +2,9 @@
 
 ## Sources
 
-- Howard, R. A. (1966), *Information Value Theory*.
+- Howard, R. A. (1966), [Information Value Theory](https://doi.org/10.1109/TSSC.1966.300074).
 - ISPOR (2020), [Value of Information Analysis for Research Decisions — Report 1](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analysis-for-research-decisions-an-introduction).
-- ISPOR (2020), [Value of Information Analytical Methods — Report 2](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analytical-methods-report-2).
+- ISPOR (2020), [Value of Information Analytical Methods — Report 2](https://www.ispor.org/heor-resources/good-practices/article/value-of-information-analytical-methods-report-2). [Open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7373630/)
 
 This worksheet adapts formal VOI for lightweight decisions. It is not a substitute for a quantitative VOI model.
 
