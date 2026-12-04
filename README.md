@@ -6,7 +6,7 @@ A Markdown skill for deciding whether to act, gather evidence, or stop. Start wi
 
 For a Codex project, create `.agents/skills/decision-portal/` and copy this repository’s `SKILL.md` and `references/` into it. In a fresh task, type `$decision-portal` followed by your decision. For manual use, start at the [entry point](SKILL.md).
 
-An offline installation check on macOS with Codex CLI 0.173.0 found the revised skill in a fresh project after copying those nine Markdown files. On Codex CLI 0.172.0, the previous candidate was discovered in a trusted project and explicitly invoked by name. Two earlier unprompted trials recorded one relevant activation and one routine bypass. Their isolation limitation and the small sample restrict what can be said about automatic activation. [Evaluation report](evaluation/results/decision-portal-pilot.md)
+On macOS with Codex CLI 0.173.0, an explicit request retrieved and applied the installed Value of Information worksheet. A relevant unprompted request produced an answer without an observed skill read. If you want a particular worksheet, ask for it by name. [Runtime observations and limits](evaluation/results/candidate-review.md#runtime-behavior)
 
 ## Examples from the synthetic pilot
 
@@ -34,4 +34,4 @@ The public scenarios, paired outcomes and measured overhead describe the evidenc
 
 ## Status
 
-This is a revised candidate. The previous version tied a short cost-benefit prompt on all ten frozen scenarios and used more tokens. The revision makes the short decision the default and keeps the source-attributed worksheets available on demand. The published comparisons evaluated the previous version. [Evidence and design rationale](evaluation/results/decision-portal-pilot.md)
+The short cost-benefit prompt and the skill tied on all ten synthetic decisions in the original pilot and on all six in a follow-up with the revised candidate. The skill used more input tokens in both comparisons. For similar decisions, start with the short prompt. The worksheets remain available when you want to apply a particular method. Whether they improve decisions in practice remains open. [Original pilot](evaluation/results/decision-portal-pilot.md) · [Candidate review](evaluation/results/candidate-review.md)
